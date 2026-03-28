@@ -1,0 +1,10 @@
+C:\Users\Miguel Rafael\source\repos\LifeSimConsole\bin\Debug\LifeSimConsole.exe.config
+C:\Users\Miguel Rafael\source\repos\LifeSimConsole\bin\Debug\LifeSimConsole.exe
+C:\Users\Miguel Rafael\source\repos\LifeSimConsole\bin\Debug\LifeSimConsole.pdb
+C:\Users\Miguel Rafael\source\repos\LifeSimConsole\bin\Debug\Bogus.dll
+C:\Users\Miguel Rafael\source\repos\LifeSimConsole\bin\Debug\Bogus.xml
+C:\Users\Miguel Rafael\source\repos\LifeSimConsole\obj\Debug\LifeSimConsole.csproj.AssemblyReference.cache
+C:\Users\Miguel Rafael\source\repos\LifeSimConsole\obj\Debug\LifeSimConsole.csproj.CoreCompileInputs.cache
+C:\Users\Miguel Rafael\source\repos\LifeSimConsole\obj\Debug\LifeSimC.42D68760.Up2Date
+C:\Users\Miguel Rafael\source\repos\LifeSimConsole\obj\Debug\LifeSimConsole.exe
+C:\Users\Miguel Rafael\source\repos\LifeSimConsole\obj\Debug\LifeSimConsole.pdb
