@@ -9,7 +9,6 @@ namespace LifeSimConsole
     internal class Man : Human
     {
         public int strength { get; set;  }
-        public int health;
 
         public Man(int strength, string name)
         {

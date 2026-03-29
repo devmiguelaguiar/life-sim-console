@@ -22,15 +22,15 @@ namespace LifeSimConsole
 
             if (gene == 1) 
             {
-                string nameM = faker.Name.FirstName(Gender.Male);
-                Man son = new Man(m.strength,nameM);
+                string name = faker.Name.FirstName(Gender.Male);
+                Man son = new Man(m.strength,name);
                 Console.WriteLine($"nasceu um garoto chamado:{son.name}");
                 return son;
             }
             else
             {
-                string nameW = faker.Name.FirstName(Gender.Female);
-                Woman son = new Woman(nameW,w.fertility);
+                string name = faker.Name.FirstName(Gender.Female);
+                Woman son = new Woman(name,w.fertility);
                 Console.WriteLine($"nasceu uma garota chamada:{son.name}");
                 return son;
             }

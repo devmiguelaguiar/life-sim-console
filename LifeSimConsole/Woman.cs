@@ -9,7 +9,6 @@ namespace LifeSimConsole
     internal class Woman : Human
     {
         public int fertility {  get; set; }
-        public int health;
 
         public Woman(string name, int fertility)
         {

@@ -9,5 +9,6 @@ namespace LifeSimConsole
     internal class Human
     {
         public string name {  get; set; }
+        public int health;
     }
 }

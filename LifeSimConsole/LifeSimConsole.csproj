@@ -47,9 +47,11 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Human.cs" />
+    <Compile Include="HumanCreation.cs" />
     <Compile Include="Man.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Couple.cs" />
     <Compile Include="Reproduction.cs" />
     <Compile Include="Woman.cs" />
   </ItemGroup>
