@@ -3,32 +3,36 @@
   "WorkspaceRootPath": "C:\\Users\\Miguel Rafael\\source\\repos\\LifeSimConsole\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E537F23A-F1FC-49B3-8316-95D3F88E5816}|LifeSimConsole.csproj|c:\\users\\miguel rafael\\source\\repos\\lifesimconsole\\humancreation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E537F23A-F1FC-49B3-8316-95D3F88E5816}|LifeSimConsole.csproj|solutionrelative:humancreation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E537F23A-F1FC-49B3-8316-95D3F88E5816}|LifeSimConsole.csproj|C:\\Users\\Miguel Rafael\\source\\repos\\LifeSimConsole\\man.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E537F23A-F1FC-49B3-8316-95D3F88E5816}|LifeSimConsole.csproj|solutionrelative:man.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E537F23A-F1FC-49B3-8316-95D3F88E5816}|LifeSimConsole.csproj|c:\\users\\miguel rafael\\source\\repos\\lifesimconsole\\battle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E537F23A-F1FC-49B3-8316-95D3F88E5816}|LifeSimConsole.csproj|solutionrelative:battle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E537F23A-F1FC-49B3-8316-95D3F88E5816}|LifeSimConsole.csproj|C:\\Users\\Miguel Rafael\\source\\repos\\LifeSimConsole\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E537F23A-F1FC-49B3-8316-95D3F88E5816}|LifeSimConsole.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E537F23A-F1FC-49B3-8316-95D3F88E5816}|LifeSimConsole.csproj|C:\\Users\\Miguel Rafael\\source\\repos\\LifeSimConsole\\reproduction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E537F23A-F1FC-49B3-8316-95D3F88E5816}|LifeSimConsole.csproj|c:\\users\\miguel rafael\\source\\repos\\lifesimconsole\\reproduction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E537F23A-F1FC-49B3-8316-95D3F88E5816}|LifeSimConsole.csproj|solutionrelative:reproduction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E537F23A-F1FC-49B3-8316-95D3F88E5816}|LifeSimConsole.csproj|c:\\users\\miguel rafael\\source\\repos\\lifesimconsole\\couple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{E537F23A-F1FC-49B3-8316-95D3F88E5816}|LifeSimConsole.csproj|C:\\Users\\Miguel Rafael\\source\\repos\\LifeSimConsole\\couple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E537F23A-F1FC-49B3-8316-95D3F88E5816}|LifeSimConsole.csproj|solutionrelative:couple.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E537F23A-F1FC-49B3-8316-95D3F88E5816}|LifeSimConsole.csproj|C:\\Users\\Miguel Rafael\\source\\repos\\LifeSimConsole\\human.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E537F23A-F1FC-49B3-8316-95D3F88E5816}|LifeSimConsole.csproj|solutionrelative:human.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E537F23A-F1FC-49B3-8316-95D3F88E5816}|LifeSimConsole.csproj|C:\\Users\\Miguel Rafael\\source\\repos\\LifeSimConsole\\humancreation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E537F23A-F1FC-49B3-8316-95D3F88E5816}|LifeSimConsole.csproj|solutionrelative:humancreation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E537F23A-F1FC-49B3-8316-95D3F88E5816}|LifeSimConsole.csproj|C:\\Users\\Miguel Rafael\\source\\repos\\LifeSimConsole\\woman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E537F23A-F1FC-49B3-8316-95D3F88E5816}|LifeSimConsole.csproj|solutionrelative:woman.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E537F23A-F1FC-49B3-8316-95D3F88E5816}|LifeSimConsole.csproj|C:\\Users\\Miguel Rafael\\source\\repos\\LifeSimConsole\\human.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E537F23A-F1FC-49B3-8316-95D3F88E5816}|LifeSimConsole.csproj|solutionrelative:human.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E537F23A-F1FC-49B3-8316-95D3F88E5816}|LifeSimConsole.csproj|C:\\Users\\Miguel Rafael\\source\\repos\\LifeSimConsole\\man.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E537F23A-F1FC-49B3-8316-95D3F88E5816}|LifeSimConsole.csproj|solutionrelative:man.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,37 +42,50 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
+              "Title": "Battle.cs",
+              "DocumentMoniker": "C:\\Users\\Miguel Rafael\\source\\repos\\LifeSimConsole\\Battle.cs",
+              "RelativeDocumentMoniker": "Battle.cs",
+              "ToolTip": "C:\\Users\\Miguel Rafael\\source\\repos\\LifeSimConsole\\Battle.cs",
+              "RelativeToolTip": "Battle.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAiwC4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-30T00:37:02.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "Couple.cs",
               "DocumentMoniker": "C:\\Users\\Miguel Rafael\\source\\repos\\LifeSimConsole\\Couple.cs",
               "RelativeDocumentMoniker": "Couple.cs",
               "ToolTip": "C:\\Users\\Miguel Rafael\\source\\repos\\LifeSimConsole\\Couple.cs",
               "RelativeToolTip": "Couple.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAUwCAAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-29T01:51:20.815Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
               "Title": "HumanCreation.cs",
               "DocumentMoniker": "C:\\Users\\Miguel Rafael\\source\\repos\\LifeSimConsole\\HumanCreation.cs",
               "RelativeDocumentMoniker": "HumanCreation.cs",
               "ToolTip": "C:\\Users\\Miguel Rafael\\source\\repos\\LifeSimConsole\\HumanCreation.cs",
               "RelativeToolTip": "HumanCreation.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAcAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-28T18:16:03.26Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 4,
               "Title": "Human.cs",
               "DocumentMoniker": "C:\\Users\\Miguel Rafael\\source\\repos\\LifeSimConsole\\Human.cs",
               "RelativeDocumentMoniker": "Human.cs",
@@ -76,24 +93,25 @@
               "RelativeToolTip": "Human.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-28T03:02:43.979Z"
+              "WhenOpened": "2026-03-28T03:02:43.979Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 2,
               "Title": "Reproduction.cs",
               "DocumentMoniker": "C:\\Users\\Miguel Rafael\\source\\repos\\LifeSimConsole\\Reproduction.cs",
               "RelativeDocumentMoniker": "Reproduction.cs",
               "ToolTip": "C:\\Users\\Miguel Rafael\\source\\repos\\LifeSimConsole\\Reproduction.cs",
               "RelativeToolTip": "Reproduction.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAAQAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACMAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-28T02:12:22.53Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "Woman.cs",
               "DocumentMoniker": "C:\\Users\\Miguel Rafael\\source\\repos\\LifeSimConsole\\Woman.cs",
               "RelativeDocumentMoniker": "Woman.cs",
@@ -106,7 +124,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 7,
               "Title": "Man.cs",
               "DocumentMoniker": "C:\\Users\\Miguel Rafael\\source\\repos\\LifeSimConsole\\Man.cs",
               "RelativeDocumentMoniker": "Man.cs",
@@ -119,13 +137,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Miguel Rafael\\source\\repos\\LifeSimConsole\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\Miguel Rafael\\source\\repos\\LifeSimConsole\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA5AAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwCMAAAB4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-28T02:02:19.375Z",
               "EditorCaption": ""

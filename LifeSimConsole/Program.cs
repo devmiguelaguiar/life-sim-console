@@ -16,6 +16,7 @@ namespace LifeSimConsole
             int amount = Convert.ToInt32(Console.ReadLine());
             humans = HumanCreation.HumansCreation(amount);
             var couple = Couple.GetRandomCouple(humans);
+            var treeHumans = Couple.GetRandomThree(humans);
             Console.WriteLine("Esses são os seus humanos:");
 
 
@@ -32,7 +33,7 @@ namespace LifeSimConsole
                 string question = Console.ReadLine();
                 if(question == "sim")
                 {
-                    Human newHuman = Reproduction.reproduction(couple.man,couple.woman);
+                    Human newHuman = Battle.BattleForFemale(treeHumans.man1, treeHumans.man2, treeHumans.woman, humans);
 
                     humans.Add(newHuman);
                     Console.WriteLine("Aqui está sua lista de humanos:");
