@@ -47,6 +47,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Battle.cs" />
+    <Compile Include="Genetics.cs" />
     <Compile Include="Human.cs" />
     <Compile Include="HumanCreation.cs" />
     <Compile Include="Man.cs" />

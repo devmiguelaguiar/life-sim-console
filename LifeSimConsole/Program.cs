@@ -16,7 +16,7 @@ namespace LifeSimConsole
             int amount = Convert.ToInt32(Console.ReadLine());
             humans = HumanCreation.HumansCreation(amount);
             var couple = Couple.GetRandomCouple(humans);
-            var treeHumans = Couple.GetRandomThree(humans);
+            
             Console.WriteLine("Esses são os seus humanos:");
 
 
@@ -33,19 +33,21 @@ namespace LifeSimConsole
                 string question = Console.ReadLine();
                 if(question == "sim")
                 {
+                    Console.Clear();
+                    var treeHumans = Couple.GetRandomThree(humans);
                     Human newHuman = Battle.BattleForFemale(treeHumans.man1, treeHumans.man2, treeHumans.woman, humans);
 
                     humans.Add(newHuman);
                     Console.WriteLine("Aqui está sua lista de humanos:");
-                    foreach (Human h in humans)
+                    foreach (Human h in humans.Where(h => h != null))
                     {
                         if (h is Man)
                         {
-                            Console.WriteLine($"O nome dele é {h.name}, e ele é um homem");
+                            Console.WriteLine($"{h.name}(Homem)");
                         }
                         else
                         {
-                            Console.WriteLine($"O nome dela é {h.name}, e ela é uma mulher");
+                            Console.WriteLine($"{h.name}(Mulher)");
                         }
                     }
                 }

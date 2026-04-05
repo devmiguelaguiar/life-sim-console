@@ -10,5 +10,8 @@ namespace LifeSimConsole
     {
         public string name {  get; set; }
         public int health;
+        public int speed = 0;
+        public int intellect = 0;
+        public string genetics {  get; set; }
     }
 }

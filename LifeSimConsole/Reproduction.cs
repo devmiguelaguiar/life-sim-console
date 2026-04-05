@@ -1,4 +1,5 @@
 ﻿using Bogus;
+using Bogus.Bson;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -25,6 +26,8 @@ namespace LifeSimConsole
                 string name = faker.Name.FirstName(Gender.Male);
                 Man son = new Man(m.strength,name);
                 Console.WriteLine($"nasceu um garoto chamado:{son.name}");
+                son.genetics = Genetics.InheritGenetics(m, w,son);
+                Genetics.GenerateGeneticAttributes(son);
                 return son;
             }
             else
@@ -32,13 +35,16 @@ namespace LifeSimConsole
                 string name = faker.Name.FirstName(Gender.Female);
                 Woman son = new Woman(name,w.fertility);
                 Console.WriteLine($"nasceu uma garota chamada:{son.name}");
+                son.genetics = Genetics.InheritGenetics(m, w,son);
+                Genetics.GenerateGeneticAttributes(son);
                 return son;
             }
 
-            
 
 
-        
+
+
+
         }
     }
 }
